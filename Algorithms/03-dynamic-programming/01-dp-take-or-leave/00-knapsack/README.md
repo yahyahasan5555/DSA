@@ -6,14 +6,10 @@ Lecture notes + C++ code.
 
 ## Files
 
-| File                                                                                                                                                                           | What it shows                               | Time         | Memory       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------- | ------------ | ------------ |
-| [`00-knapsack-recursion.cpp`](https://github.com/yahyahasan5555/DSA/blob/main/Algorithms/03-dynamic-programming/01-dp-take-or-leave/00-knapsack/00-knapsack-recursion.cpp)     | brute force: try every Take / Leave choice  | `O(2^N)`     | `O(N)` stack |
-| [`01-knapsack-bitmask.cpp`](https://github.com/yahyahasan5555/DSA/blob/main/Algorithms/03-dynamic-programming/01-dp-take-or-leave/00-knapsack/01-knapsack-bitmask.cpp)         | brute force with bit masks (small `N` only) | `O(2^N · N)` | `O(1)`       |
-| [`02-knapsack-memoization.cpp`](https://github.com/yahyahasan5555/DSA/blob/main/Algorithms/03-dynamic-programming/01-dp-take-or-leave/00-knapsack/02-knapsack-memoization.cpp) | **DP, top-down**                            | `O(N·W)`     | `O(N·W)`     |
-| [`03-knapsack-tabulation-2d.cpp`](https://claude.ai/chat/03-knapsack-tabulation-2d.cpp)                                                                                        | **DP, bottom-up**                           | `O(N·W)`     | `O(N·W)`     |
-| [`04-knapsack-tabulation-1d.cpp`](https://claude.ai/chat/04-knapsack-tabulation-1d.cpp)                                                                                        | bottom-up with one row                      | `O(N·W)`     | **`O(W)`**   |
-| [`05-knapsack-unbounded.cpp`](https://claude.ai/chat/05-knapsack-unbounded.cpp)                                                                                                | 🎁 bonus: items can be reused               | `O(N·W)`     | `O(W)`       |
+| File                                                                                                                                                                       | What it shows                               | Time         | Memory       |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------ | ------------ |
+| [`00-knapsack-recursion.cpp`](https://github.com/yahyahasan5555/DSA/blob/main/Algorithms/03-dynamic-programming/01-dp-take-or-leave/00-knapsack/00-knapsack-recursion.cpp) | brute force: try every Take / Leave choice  | `O(2^N)`     | `O(N)` stack |
+| [`01-knapsack-bitmask.cpp`](https://github.com/yahyahasan5555/DSA/blob/main/Algorithms/03-dynamic-programming/01-dp-take-or-leave/00-knapsack/01-knapsack-bitmask.cpp)     | brute force with bit masks (small `N` only) | `O(2^N · N)` | `O(1)`       |
 
 ---
 
